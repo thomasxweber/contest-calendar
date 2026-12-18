@@ -49,7 +49,7 @@ CMO - DARC Clubmeisterschaft Open
 
 KW - DARC Kurzwellenpokal
 
-UWK - DARC UKW Pokal
+UKW - DARC UKW Pokal
 
 
 [Stand: 2026-12-18]
