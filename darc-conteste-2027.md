@@ -42,10 +42,15 @@
 
 Alle Zeiten in UTC.
 
+
 CMC - DARC Clubmeisterschaft Classic
+
 CMO - DARC Clubmeisterschaft Open
+
 KW - DARC Kurzwellenpokal
+
 UWK - DARC UKW Pokal
+
 
 [Stand: 2026-12-18]
 [Quelle: www.darc.de]
