@@ -34,8 +34,8 @@
 - Sa 2027-10-16 15:00 - So 2027-10-17 14:59 **Worked All Germany Contest** [CW/SSB] [80m - 10m] (CMC/CMO/KW)
 
 ## November 2027
-- Sa 2027-11-07 14:00 - So 2027-11-08 13:59 **IARU Region 1 Marconi Memorial CW Contest** [CW] [144 MHz] (CMC/CMO/UKW)
-- Sa 2027-11-14 00:00 - So 2027-11-15 23:59 **WAE DX Contest RTTY** [RTTY] [80m - 10m] (CMO/KW)
+- Sa 2027-11-06 14:00 - So 2027-11-07 13:59 **IARU Region 1 Marconi Memorial CW Contest** [CW] [144 MHz] (CMC/CMO/UKW)
+- Sa 2027-11-13 00:00 - So 2027-11-14 23:59 **WAE DX Contest RTTY** [RTTY] [80m - 10m] (CMO/KW)
 
 ## Dezember 2027
 - So 2027-12-26 08:30 - So 2027-12-26 10:59 **DARC Weihnachtscontest** [CW/SSB] [80m - 40m] (CMC/CMO)
