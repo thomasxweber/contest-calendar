@@ -1,4 +1,4 @@
-# DARC Conteste 2027
+# DARC Clubmeisterschaft - Conteste 2027
 
 ## Januar 2027
 - Sa 2027-01-10 09:00 - Sa 2027-01-10 10:59 **DARC 10m Contest** [CW/SSB] [28 MHz] (CMC/CMO/KW)
@@ -15,7 +15,7 @@
 - Sa 2027-05-01 14:00 - So 2027-05-02 13:59 **DARC UKW-Wettbewerb** [CW/SSB/FM] [144 MHz - Laser] (CMC/CMO/UKW)
 
 ## Juni 2027
-- Sa 2027-06-05 14:00 - So 2027-06-06 13:59 **DARC µW-Wettbewerb** [CW/SSB/FM] [1296 MHz - Laser] (CMO/UKW)
+- Sa 2027-06-05 14:00 - So 2027-06-06 13:59 **DARC Mikrowellen-Wettbewerb** [CW/SSB/FM] [1296 MHz - Laser] (CMO/UKW)
 - Sa 2027-06-05 15:00 - So 2027-06-06 14:59 **IARU Region 1 Fieldday CW** [CW] [160m - 10m] (CMC/CMO/KW)
 
 ## Juli 2027
@@ -30,11 +30,11 @@
 - Sa 2027-09-11 00:00 - So 2027-09-12 23:59 **WAE DX Contest SSB** [SSB] [80m - 10m] (CMC/CMO/KW)
 
 ## Oktober 2027
-- Sa 2027-10-02 14:00 - So 2027-10-03 13:59 **IARU Region 1 UHF/µW Contest** [CW/SSB/FM] [432 MHz und höher] (CMC/CMO/UKW)
+- Sa 2027-10-02 14:00 - So 2027-10-03 13:59 **IARU Region 1 UHF/Microwaves Contest** [CW/SSB/FM] [432 MHz und höher] (CMC/CMO/UKW)
 - Sa 2027-10-16 15:00 - So 2027-10-17 14:59 **Worked All Germany Contest** [CW/SSB] [80m - 10m] (CMC/CMO/KW)
 
 ## November 2027
-- Sa 2027-11-06 14:00 - So 2027-11-07 13:59 **IARU Region 1 Marconi Memorial CW Contest** [CW] [144 MHz] (CMC/CMO/UKW)
+- Sa 2027-11-06 14:00 - So 2027-11-07 13:59 **IARU Region 1 Marconi Memorial Contest VHF** [CW] [144 MHz] (CMC/CMO/UKW)
 - Sa 2027-11-13 00:00 - So 2027-11-14 23:59 **WAE DX Contest RTTY** [RTTY] [80m - 10m] (CMO/KW)
 
 ## Dezember 2027
